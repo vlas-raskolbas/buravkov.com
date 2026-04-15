@@ -109,4 +109,14 @@ function sumNumbers($a, $b) {
 }
 echo "<h2>10 задание</h2>";
 echo "Сумма 12 и 8: " . sumNumbers(12, 8) . "<br><br>";
+
+/* 11. Функция, которая отнимает от первого числа второе и делит на третье. */
+function calcExpression($a, $b, $c) {
+    if ($c == 0) {
+        return "На ноль делить нельзя";
+    }
+    return ($a - $b) / $c;
+}
+echo "<h2>11 задание</h2>";
+echo "Результат: " . calcExpression(20, 5, 3) . "<br><br>";
 ?>
