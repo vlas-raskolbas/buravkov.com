@@ -72,4 +72,16 @@ foreach ($values as $a) {
     echo "a = $a, результат = $result6<br>";
 }
 echo "<br>";
+
+/* 7. Перевод секунд в дни, часы, минуты и секунды. */
+$totalSeconds = 98765;
+$days = intdiv($totalSeconds, 86400);
+$remaining = $totalSeconds % 86400;
+$hours = intdiv($remaining, 3600);
+$remaining = $remaining % 3600;
+$minutes = intdiv($remaining, 60);
+$seconds = $remaining % 60;
+
+echo "<h2>7 задание</h2>";
+echo "$totalSeconds секунд = $days дн. $hours ч. $minutes мин. $seconds сек.<br><br>";
 ?>
