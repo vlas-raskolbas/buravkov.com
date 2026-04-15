@@ -84,4 +84,15 @@ $seconds = $remaining % 60;
 
 echo "<h2>7 задание</h2>";
 echo "$totalSeconds секунд = $days дн. $hours ч. $minutes мин. $seconds сек.<br><br>";
+
+/* 8. Если число не меньше 50, вывести квадрат; если больше 10 и меньше 30, вывести 0; иначе Ошибка. */
+$num8 = 25;
+echo "<h2>8 задание</h2>";
+if ($num8 >= 50) {
+    echo "Квадрат: " . ($num8 * $num8) . "<br><br>";
+} elseif ($num8 > 10 && $num8 < 30) {
+    echo "0<br><br>";
+} else {
+    echo "Ошибка<br><br>";
+}
 ?>
