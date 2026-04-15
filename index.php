@@ -42,4 +42,19 @@ if ($min >= 0 && $min <= 14) {
 } else {
     echo "Некорректное значение<br><br>";
 }
+
+/* 5. В переменной $month лежит число от 1 до 12. Определите пору года. */
+$month = 10;
+echo "<h2>5 задание</h2>";
+if ($month == 12 || $month == 1 || $month == 2) {
+    echo "Зима<br><br>";
+} elseif ($month >= 3 && $month <= 5) {
+    echo "Весна<br><br>";
+} elseif ($month >= 6 && $month <= 8) {
+    echo "Лето<br><br>";
+} elseif ($month >= 9 && $month <= 11) {
+    echo "Осень<br><br>";
+} else {
+    echo "Некорректный месяц<br><br>";
+}
 ?>
