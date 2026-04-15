@@ -119,4 +119,20 @@ function calcExpression($a, $b, $c) {
 }
 echo "<h2>11 задание</h2>";
 echo "Результат: " . calcExpression(20, 5, 3) . "<br><br>";
+
+/* 12. Функция, которая принимает число от 1 до 7 и возвращает день недели на русском языке. */
+function getDayOfWeek($day) {
+    switch ($day) {
+        case 1: return "Понедельник";
+        case 2: return "Вторник";
+        case 3: return "Среда";
+        case 4: return "Четверг";
+        case 5: return "Пятница";
+        case 6: return "Суббота";
+        case 7: return "Воскресенье";
+        default: return "Некорректное число";
+    }
+}
+echo "<h2>12 задание</h2>";
+echo "День недели для числа 4: " . getDayOfWeek(4) . "<br>";
 ?>
