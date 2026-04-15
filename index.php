@@ -57,4 +57,19 @@ if ($month == 12 || $month == 1 || $month == 2) {
 } else {
     echo "Некорректный месяц<br><br>";
 }
+
+/* 6. Если $a равна 0 или 2, прибавьте 7, иначе поделите на 10. Проверка для 5, 0, -3, 2. */
+echo "<h2>6 задание</h2>";
+$values = [5, 0, -3, 2];
+
+foreach ($values as $a) {
+    $result6 = $a;
+    if ($result6 == 0 || $result6 == 2) {
+        $result6 += 7;
+    } else {
+        $result6 /= 10;
+    }
+    echo "a = $a, результат = $result6<br>";
+}
+echo "<br>";
 ?>
