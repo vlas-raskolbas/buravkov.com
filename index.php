@@ -95,4 +95,11 @@ if ($num8 >= 50) {
 } else {
     echo "Ошибка<br><br>";
 }
+
+/* 9. Функция, которая возвращает квадрат числа. */
+function squareNumber($n) {
+    return $n * $n;
+}
+echo "<h2>9 задание</h2>";
+echo "Квадрат числа 6: " . squareNumber(6) . "<br><br>";
 ?>
