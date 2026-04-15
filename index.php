@@ -102,4 +102,11 @@ function squareNumber($n) {
 }
 echo "<h2>9 задание</h2>";
 echo "Квадрат числа 6: " . squareNumber(6) . "<br><br>";
+
+/* 10. Функция, которая возвращает сумму двух чисел. */
+function sumNumbers($a, $b) {
+    return $a + $b;
+}
+echo "<h2>10 задание</h2>";
+echo "Сумма 12 и 8: " . sumNumbers(12, 8) . "<br><br>";
 ?>
