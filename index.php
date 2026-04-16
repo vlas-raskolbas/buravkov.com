@@ -74,4 +74,14 @@ echo "<pre>";
 print_r($mapped);
 echo "</pre><br>";
 
+/* 5. Проверка длины пароля. */
+$password = "qwerty12";
+$length = strlen($password);
+
+echo "<h2>5 задание</h2>";
+if ($length > 5 && $length < 10) {
+    echo "Пароль подходит<br><br>";
+} else {
+    echo "Нужно придумать другой пароль<br><br>";
+}
 ?>
