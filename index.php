@@ -112,4 +112,13 @@ $newDate = str_replace(".", "-", $date);
 
 echo "<h2>8 задание</h2>";
 echo $newDate . "<br><br>";
+
+/* 9. Разбиение строки на массив с помощью explode. */
+$string = "html css php";
+$arrayWords = explode(" ", $string);
+
+echo "<h2>9 задание</h2>";
+echo "<pre>";
+print_r($arrayWords);
+echo "</pre><br>";
 ?>
