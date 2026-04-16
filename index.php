@@ -105,4 +105,11 @@ if ($end === ".png" || $end === ".jpg") {
 } else {
     echo "нет<br><br>";
 }
+
+/* 8. Замена точек на дефисы. */
+$date = "16.04.2021";
+$newDate = str_replace(".", "-", $date);
+
+echo "<h2>8 задание</h2>";
+echo $newDate . "<br><br>";
 ?>
