@@ -121,4 +121,11 @@ echo "<h2>9 задание</h2>";
 echo "<pre>";
 print_r($arrayWords);
 echo "</pre><br>";
+
+/* 10. Создание строки из массива с помощью implode. */
+$languages = ['html', 'css', 'php'];
+$line = implode(", ", $languages);
+
+echo "<h2>10 задание</h2>";
+echo $line . "<br>";
 ?>
