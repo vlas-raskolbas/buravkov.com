@@ -94,4 +94,15 @@ if (strpos($url, 'http://') === 0 || strpos($url, 'https://') === 0) {
 } else {
     echo "нет<br><br>";
 }
+
+/* 7. Проверка, заканчивается ли строка на .png или .jpg */
+$fileName = "photo.jpg";
+$end = substr($fileName, -4);
+
+echo "<h2>7 задание</h2>";
+if ($end === ".png" || $end === ".jpg") {
+    echo "да<br><br>";
+} else {
+    echo "нет<br><br>";
+}
 ?>
