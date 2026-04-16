@@ -51,4 +51,27 @@ echo "<h2>3 задание</h2>";
 echo "operation(10, 5, sum) = " . operation(10, 5, $sumOperation) . "<br>";
 echo "operation(10, 5, mul) = " . operation(10, 5, 'mul') . "<br><br>";
 
+/* 4. Своя функция array_map(fn, array). */
+function myArrayMap($fn, $array) {
+    $result = [];
+
+    if (!is_callable($fn) || !is_array($array)) {
+        return $result;
+    }
+
+    foreach ($array as $item) {
+        $result[] = $fn($item);
+    }
+
+    return $result;
+}
+
+$squareFn = fn($x) => (float)$x * (float)$x;
+$mapped = myArrayMap($squareFn, [1, 2, 3, 4]);
+
+echo "<h2>4 задание</h2>";
+echo "<pre>";
+print_r($mapped);
+echo "</pre><br>";
+
 ?>
