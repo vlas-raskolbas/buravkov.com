@@ -84,4 +84,14 @@ if ($length > 5 && $length < 10) {
 } else {
     echo "Нужно придумать другой пароль<br><br>";
 }
+
+/* 6. Проверка, начинается ли строка с http:// или https:// */
+$url = "https://buravkov.com";
+
+echo "<h2>6 задание</h2>";
+if (strpos($url, 'http://') === 0 || strpos($url, 'https://') === 0) {
+    echo "да<br><br>";
+} else {
+    echo "нет<br><br>";
+}
 ?>
