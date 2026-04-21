@@ -71,4 +71,11 @@ echo "<h2>7 задание</h2>";
 echo "<pre>";
 print_r($result7);
 echo "</pre><br>";
+
+/* 8. Найти позицию первого элемента '-' */
+$arr8 = ['a', '-', 'b', '-', 'c', '-', 'd'];
+$position8 = array_search('-', $arr8, true);
+
+echo "<h2>8 задание</h2>";
+echo "Позиция первого '-': $position8<br><br>";
 ?>
