@@ -28,5 +28,13 @@ if ($key3 !== false) {
     echo "Элемента 3 нет в массиве<br><br>";
 }
 
+/* 4. Объединить два массива */
+$arr4a = [1, 2, 3];
+$arr4b = ['a', 'b', 'c'];
+$result4 = array_merge($arr4a, $arr4b);
 
+echo "<h2>4 задание</h2>";
+echo "<pre>";
+print_r($result4);
+echo "</pre><br>";
 ?>
