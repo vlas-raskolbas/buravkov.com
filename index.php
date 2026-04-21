@@ -107,4 +107,13 @@ echo "</pre>";
 echo "Сортировка arsort:<br><pre>";
 print_r($arsortArr);
 echo "</pre><br>";
+
+/* 10. Найти сумму цифр строки без цикла */
+$str10 = '1234567890';
+$arr10 = str_split($str10);
+$arr10 = array_map('intval', $arr10);
+$sum10 = array_sum($arr10);
+
+echo "<h2>10 задание</h2>";
+echo "Сумма цифр: $sum10<br><br>";
 ?>
