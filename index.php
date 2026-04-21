@@ -116,4 +116,12 @@ $sum10 = array_sum($arr10);
 
 echo "<h2>10 задание</h2>";
 echo "Сумма цифр: $sum10<br><br>";
+
+/* 11. Заполнить массив 10-ю буквами x */
+$result11 = array_fill(0, 10, 'x');
+
+echo "<h2>11 задание</h2>";
+echo "<pre>";
+print_r($result11);
+echo "</pre><br>";
 ?>
