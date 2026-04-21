@@ -37,4 +37,13 @@ echo "<h2>4 задание</h2>";
 echo "<pre>";
 print_r($result4);
 echo "</pre><br>";
+
+/* 5. array_slice: получить массив 2, 3, 4 */
+$arr5 = [1, 2, 3, 4, 5];
+$result5 = array_slice($arr5, 1, 3);
+
+echo "<h2>5 задание</h2>";
+echo "<pre>";
+print_r($result5);
+echo "</pre><br>";
 ?>
