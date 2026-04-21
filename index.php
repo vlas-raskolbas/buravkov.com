@@ -46,4 +46,19 @@ echo "<h2>5 задание</h2>";
 echo "<pre>";
 print_r($result5);
 echo "</pre><br>";
+
+/* 6. Получить отдельно ключи и значения */
+$arr6 = ['a' => 1, 'b' => 2, 'c' => 3];
+$keys = array_keys($arr6);
+$values = array_values($arr6);
+
+echo "<h2>6 задание</h2>";
+echo "Ключи:<br>";
+echo "<pre>";
+print_r($keys);
+echo "</pre>";
+echo "Значения:<br>";
+echo "<pre>";
+print_r($values);
+echo "</pre><br>";
 ?>
