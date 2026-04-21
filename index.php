@@ -13,7 +13,7 @@
         <div class="card">
             <h1>Регистрация</h1>
 
-            <form action="#" method="get" class="form-box">
+              <form action="action.php" method="post" class="form-box">
                 <label for="name">Имя:</label>
                 <input id="name" type="text" name="name" placeholder="Введите имя">
 
