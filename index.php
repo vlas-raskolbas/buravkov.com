@@ -124,4 +124,14 @@ echo "<h2>11 задание</h2>";
 echo "<pre>";
 print_r($result11);
 echo "</pre><br>";
+
+/* 12. Найти общие элементы двух массивов */
+$arr12a = [1, 2, 3, 4, 5];
+$arr12b = [3, 4, 5, 6, 7];
+$result12 = array_intersect($arr12a, $arr12b);
+
+echo "<h2>12 задание</h2>";
+echo "<pre>";
+print_r($result12);
+echo "</pre><br>";
 ?>
