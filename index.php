@@ -16,4 +16,17 @@ $lastElement = $arr2[count($arr2) - 1];
 
 echo "<h2>2 задание</h2>";
 echo "Последний элемент: $lastElement<br><br>";
+
+/* 3. Проверить, что в массиве есть элемент со значением 3 */
+$arr3 = [1, 2, 3, 4, 5];
+$key3 = array_search(3, $arr3, true);
+
+echo "<h2>3 задание</h2>";
+if ($key3 !== false) {
+    echo "Элемент 3 есть в массиве<br><br>";
+} else {
+    echo "Элемента 3 нет в массиве<br><br>";
+}
+
+
 ?>
