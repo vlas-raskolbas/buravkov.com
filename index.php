@@ -78,4 +78,33 @@ $position8 = array_search('-', $arr8, true);
 
 echo "<h2>8 задание</h2>";
 echo "Позиция первого '-': $position8<br><br>";
+
+/* 9. Различные типы сортировок */
+$arr9 = ['3' => 'a', '1' => 'c', '2' => 'e', '4' => 'b'];
+
+$asortArr = $arr9;
+asort($asortArr);
+
+$ksortArr = $arr9;
+ksort($ksortArr);
+
+$arsortArr = $arr9;
+arsort($arsortArr);
+
+echo "<h2>9 задание</h2>";
+echo "Исходный массив:<br><pre>";
+print_r($arr9);
+echo "</pre>";
+
+echo "Сортировка asort:<br><pre>";
+print_r($asortArr);
+echo "</pre>";
+
+echo "Сортировка ksort:<br><pre>";
+print_r($ksortArr);
+echo "</pre>";
+
+echo "Сортировка arsort:<br><pre>";
+print_r($arsortArr);
+echo "</pre><br>";
 ?>
