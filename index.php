@@ -61,4 +61,14 @@ echo "Значения:<br>";
 echo "<pre>";
 print_r($values);
 echo "</pre><br>";
+
+/* 7. array_combine: сделать массив a=>1, b=>2, c=>3 */
+$arr7keys = ['a', 'b', 'c'];
+$arr7values = [1, 2, 3];
+$result7 = array_combine($arr7keys, $arr7values);
+
+echo "<h2>7 задание</h2>";
+echo "<pre>";
+print_r($result7);
+echo "</pre><br>";
 ?>
